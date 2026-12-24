@@ -14,7 +14,7 @@ author_profile: true
 [Draft Coming soon].
 <br>
 
-**Educational Decisions in the Shadow of Cronyism: An Empirical Study of College Graduates in China**, with *Xiaofan Zhu* (Revise and Resubmit at Economica)
+**Educational Decisions in the Shadow of Cronyism: An Empirical Study of College Graduates in China**, with *<u><a href="https://www.xmu.edu.my/staff/zhu-xiaofan" target="_blank">Xiaofan Zhu</a></u>* (Revise and Resubmit at Economica)
 <br>
 <br>
 **Abstract:** This paper investigates how inefficient political institutions, marked by rampant corruption and cronyism, shape students' educational choices based on their political connections. Utilizing the recent anti-corruption campaign in China, we find that college graduates with cadre parents from more corrupt regions are more likely to pursue further studies after the campaign. The effects are more pronounced among students with a non-STEM major, lower academic performance, and more powerful political connections, and among males. The study of underlying mechanisms suggests a more equitable post-campaign employment environment, where connected students need stronger educational qualifications to remain competitive against their unconnected counterparts. 
@@ -24,7 +24,7 @@ author_profile: true
 <br>
 
 **How Does On-Campus Housing Shape Students’ Outcomes?**, 
-with *<u><a href="https://xuanyi-jin.github.io/research/" target="_blank">Xuanyi Jin</a></u>, <u><a href="https://www.bayes.city.ac.uk/faculties-and-research/experts/sujata-visaria" target="_blank">Sujata Visaria</a></u>, and Xiaofan Zhu* (Revise and Resubmit at Economics of Education Review)
+with *<u><a href="https://xuanyi-jin.github.io/research/" target="_blank">Xuanyi Jin</a></u>, <u><a href="https://www.bayes.city.ac.uk/faculties-and-research/experts/sujata-visaria" target="_blank">Sujata Visaria</a></u>, and <u><a href="https://www.xmu.edu.my/staff/zhu-xiaofan" target="_blank">Xiaofan Zhu</a></u>* (Revise and Resubmit at Economics of Education Review)
 <br>
 <br>
 **Abstract:** We investigate the impact of on-campus housing on both academic and non-academic outcomes among undergraduate students. To identify causal effects, we leverage the housing allocation policy at a leading public university in Hong Kong, where local applicants receive hall offers in a randomly determined order conditional on the commuting time between home and campus. We find that living in a student dormitory decreases students' annual GPA by 0.12 points (0.18 standard deviations). There is also suggestive evidence that hall residents receive fewer job offers upon graduation. Several findings suggest that time reallocation is an important mechanism: hall residents visit the library less during the daytime and regular teaching weeks, and instead shift library use toward nighttime and examination weeks. We also find suggestive evidence that hall residents spend more time on extracurricular activities and less time studying. In addition, the GPA penalty is concentrated among residents whose roommates are from the same year of study or school, which is consistent with social interactions with similar peers crowding out study time. Our findings highlight the need to empirically evaluate the impact of on-campus student accommodation in East Asian universities rather than assuming that the positive effects from Western settings will automatically translate.
