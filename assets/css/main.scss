@@ -38,7 +38,7 @@
 @import "vendor/magnific-popup/magnific-popup";
 @import "print";
 
-/* Larger square portrait */
+/* Larger rectangular portrait */
 div.author__avatar {
   width: 110px;
   height: auto;
@@ -54,9 +54,6 @@ div.author__avatar {
   width: 100%;
   max-width: 100%;
   height: auto;
-  aspect-ratio: 1 / 1;
-  object-fit: cover;
-  object-position: center 30%;
   border-radius: 0;
 }
 
