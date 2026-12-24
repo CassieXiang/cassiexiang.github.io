@@ -5,7 +5,7 @@ title: Projects
 author_profile: true
 ---
 
-**Beyond Eldercare: The Intergenerational Effects of Long-term Care Insurance**, with *<u><a href="https://sites.google.com/view/xiaotong-li/research?authuser=0" target="_blank">Xiaotong Li</a>, <u><a href="https://sites.google.com/site/jinzhouecon/" target="_blank">Jin Zhou</a></u>, <u><a href="https://sites.google.com/view/zkhk" target="_blank">Kang Zhou</a></u>*
+**Beyond Eldercare: The Intergenerational Effects of Long-term Care Insurance**, with *<u><a href="https://sites.google.com/view/xiaotong-li/research?authuser=0" target="_blank">Xiaotong Li</a></u>, <u><a href="https://sites.google.com/site/jinzhouecon/" target="_blank">Jin Zhou</a></u>, <u><a href="https://sites.google.com/view/zkhk" target="_blank">Kang Zhou</a></u>*
 <br>
 <br>
 **Abstract:** This paper examines the impact of the public Long-term Care Insurance (LTCI) program on child development within multigenerational households. Utilizing three-generation linked data from the China Family Panel Studies and leveraging the staggered rollout of the LTCI program in China, I find that LTCI improves grandparents' health by 0.21 standard deviations and raises grandchildren's latent cognitive-skill factor by 0.348 standard deviations. The gains are concentrated among children in families with greater long-term care needs and lower socioeconomic status. Mechanism evidence suggests that LTCI reduces three-generation co-residence, improves mothers’ earnings, and increases household investment in children through higher spending on extracurricular education. Incorporating these intergenerational gains into a marginal value of public funds calculation suggests that each yuan of net government expenditure generates 2.53 in private household benefits.
