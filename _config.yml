@@ -10,13 +10,13 @@ locale                   : "en-US"
 title                    : "Chen (Cassie) Xiang"
 title_separator          : "-"
 name                     : &name "Chen (Cassie) Xiang <br/> 向 晨"
-description              : &description "PhD Candidate in Economics"
+description              : &description "PhD in Economics"
 url                      : https://cassiexiang.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "cassiexiang.github.io"
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
 breadcrumbs              : false # true, false (default)
-seo_description          : "Site for Cassie Xiang, PhD candidate in Economics at HKUST"
+seo_description          : "Site for Cassie Xiang, PhD in Economics at HKUST"
 words_per_minute         : 160
 comments:
   provider               : # false (default), "disqus", "discourse", "facebook", "google-plus", "staticman", "custom"
@@ -81,8 +81,8 @@ social:
 author:
   name             : "Chen (Cassie) Xiang"
   avatar           : "portrait_new.jpg"
-#  bio              : "PhD Candidate, <a style='color: black;' href='https://econ.hkust.edu.hk/'>Department of Econimics</a>, <a style='color: black;' href='https://hkust.edu.hk/'>The Hong Kong University of Science and Technology </a>"
-  bio              : "PhD Candidate, <a style='color: black;' href='https://econ.hkust.edu.hk/'>Department of Econimics</a>, <a style='color: black;' href='https://hkust.edu.hk/'>The Hong Kong University of Science and Technology</a>"
+#  bio              : "PhD in Economics, <a style='color: black;' href='https://econ.hkust.edu.hk/'>Department of Econimics</a>, <a style='color: black;' href='https://hkust.edu.hk/'>The Hong Kong University of Science and Technology </a>"
+  bio              : "PhD in Economics, <a style='color: black;' href='https://econ.hkust.edu.hk/'>Department of Econimics</a>, <a style='color: black;' href='https://hkust.edu.hk/'>The Hong Kong University of Science and Technology</a>"
   location         : "Hong Kong"
   employer         : 
   googlescholar    :
